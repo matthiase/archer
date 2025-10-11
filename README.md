@@ -21,6 +21,20 @@ Once a connection to the internet has been established, run the `archinstall` sc
 
 ## Post-installation
 
+Enable and start the dhcpcd and iwd services in order
+to be able to connect to your wireless network
+```
+sudo systemctl enable --now dhcpcd.service
+sudo systemctl enable --now iwd.service
+```
+Connect your wireless device to the network
+```
+iwctl station wlan0 connect Mixalot
+```
+Update the system
+```
+sudo pacman -Syu
+```
 
 ## Systemctl
 
@@ -45,5 +59,6 @@ systemctl status service-name
 systemctl restart service-name
 ```
 
-## Journalctl
 
+
+bash <(curl -sL https://raw.githubusercontent.com/username/repository/branch/path/to/script.sh)
