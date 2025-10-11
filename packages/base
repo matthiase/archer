@@ -1,0 +1,129 @@
+#1password-beta                    # Password manager and secure vault
+#1password-cli                     # Command-line interface for 1Password
+#alacritty                         # GPU-accelerated terminal emulator
+#asdcontrol-git                    # Automatic Steam Deck controller configuration
+#avahi                             # Service discovery on local networks (mDNS/DNS-SD)
+#bash-completion                   # Programmable completion for bash shell
+#bat                               # Cat clone with syntax highlighting and git integration
+blueberry                         # Bluetooth configuration tool
+#brightnessctl                     # Screen brightness control utility
+btop                              # Resource monitor with intuitive interface
+#cargo                             # Rust package manager and build tool
+#clang                             # C/C++/Objective-C compiler frontend
+#cups                              # Print server and spooling system
+#cups-browsed                      # Automatic printer discovery service
+#cups-filters                      # Print filters and backends for CUPS
+#cups-pdf                          # Virtual PDF printer for CUPS
+#docker                            # Container platform for applications
+#docker-buildx                     # Docker CLI plugin for extended build capabilities
+#docker-compose                    # Tool for defining multi-container Docker applications
+#dust                              # Intuitive disk usage analyzer
+#evince                            # Document viewer for PDF and other formats
+#eza                               # Modern replacement for ls with colors and icons
+#fastfetch                         # System information tool with fast performance
+#fcitx5                            # Input method framework
+#fcitx5-gtk                        # GTK integration for Fcitx5
+#fcitx5-qt                         # Qt integration for Fcitx5
+#fd                                # Fast and user-friendly alternative to find
+#ffmpegthumbnailer                 # Lightweight video thumbnail generator
+#fontconfig                        # Font configuration and customization library
+fzf                               # Command-line fuzzy finder
+#github-cli                        # GitHub's official command-line tool
+#gnome-calculator                  # Calculator application
+gnome-keyring                     # Password and secrets manager
+#gnome-themes-extra                # Additional themes for GNOME applications
+#gum                               # Tool for glamorous shell scripts
+#gvfs-mtp                          # MTP device support for GVFS
+#gvfs-smb                          # SMB/CIFS network share support for GVFS
+hypridle                          # Idle daemon for Hyprland
+hyprland                          # Dynamic tiling Wayland compositor
+hyprland-qtutils                  # Qt utilities for Hyprland
+hyprlock                          # Screen locker for Hyprland
+#hyprpicker                        # Color picker for Hyprland
+#hyprshot                          # Screenshot utility for Hyprland
+#hyprsunset                        # Blue light filter for Hyprland
+#imagemagick                       # Image manipulation and conversion suite
+#impala                            # Standalone terminal for Alacritty
+#imv                               # Lightweight image viewer for Wayland/X11
+inetutils                         # Collection of common network programs
+iwd                               # Wireless daemon for Linux
+#jq                                # Command-line JSON processor
+#kdenlive                          # Non-linear video editor
+kitty                              # Terminal emulator
+#kvantum-qt5                       # SVG-based Qt5 theme engine
+#lazydocker                        # Terminal UI for Docker management
+#lazygit                           # Terminal UI for git commands
+less                              # File pager program
+#libyaml                           # YAML parser and emitter library
+#libqalculate                      # Multi-purpose calculator library
+#libreoffice                       # Full-featured office productivity suite
+#llvm                              # Compiler infrastructure and toolchain
+#localsend                         # Cross-platform file sharing over local network
+#luarocks                          # Package manager for Lua modules
+mako                              # Lightweight Wayland notification daemon
+#man                               # Manual page system and viewer
+#mariadb-libs                      # MariaDB client libraries
+#mise                              # Polyglot runtime manager (asdf successor)
+#mpv                               # Media player based on MPlayer/mplayer2
+#nautilus                          # GNOME file manager
+noto-fonts                        # Google's font family with wide Unicode support
+noto-fonts-cjk                    # Chinese, Japanese, Korean fonts from Google
+noto-fonts-emoji                  # Google's emoji font
+noto-fonts-extra                  # Additional Noto font variants
+#nss-mdns                          # NSS module for multicast DNS resolution
+#nvim                              # Hyperextensible text editor based on Vim
+#obs-studio                        # Screen recording and live streaming software
+#obsidian                          # Markdown-based knowledge base and note-taking app
+#omarchy-chromium                  # Chromium browser (custom package)
+#omarchy-lazyvim                   # Neovim configuration starter (custom package)
+#pamixer                           # PulseAudio command-line mixer
+#pinta                             # Simple drawing and image editing program
+#playerctl                         # Media player controller
+#plocate                           # Fast file locating tool
+plymouth                          # Graphical boot splash screen
+#polkit-gnome                      # PolicyKit authentication agent for GNOME
+#postgresql-libs                   # PostgreSQL client libraries
+#power-profiles-daemon             # Power profile management daemon
+#python-gobject                    # Python bindings for GObject
+#python-poetry-core                # Poetry PEP 517 build backend
+#python-terminaltexteffects        # Visual effects for terminal text
+qt5-wayland                       # Qt5 Wayland compositor support
+#ripgrep                           # Recursively search directories for regex patterns
+#satty                             # Screenshot annotation tool
+#signal-desktop                    # Private messaging application
+#slurp                             # Region selector for Wayland
+#spotify                           # Music streaming service client
+starship                          # Minimal, fast, and customizable shell prompt
+#sushi                             # Quick file previewer for GNOME
+swaybg                            # Wallpaper utility for Wayland compositors
+swayosd                           # On-screen display for volume and brightness
+#system-config-printer             # Printer configuration tool
+#tldr                              # Simplified and community-driven man pages
+#tree-sitter-cli                   # Parser generator tool and incremental parsing library
+ttf-cascadia-mono-nerd            # Cascadia Mono font with Nerd Font icons
+#ttf-ia-writer                     # iA Writer typeface font family
+ttf-jetbrains-mono-nerd           # JetBrains Mono font with Nerd Font icons
+#typora                            # Markdown editor and reader
+#tzupdate                          # Automatically update system timezone
+#ufw                               # Uncomplicated firewall
+#ufw-docker                        # UFW rules for Docker containers
+unzip                             # Extract compressed files in ZIP format
+#uwsm                              # Universal Wayland session manager
+walker-bin                        # Application launcher for Wayland
+waybar                            # Highly customizable Wayland bar
+#wf-recorder                       # Screen recorder for Wayland
+#whois                             # Query domain registration information
+#wireless-regdb                    # Wireless regulatory database
+#wiremix                           # Audio mixing utility for WirePlumber
+#wireplumber                       # Session and policy manager for PipeWire
+#wl-clip-persist                   # Keep Wayland clipboard after program exit
+#wl-clipboard                      # Command-line Wayland clipboard utilities
+#wl-screenrec                      # High-performance Wayland screen recorder
+#woff2-font-awesome                # Font Awesome icon font in WOFF2 format
+#xdg-desktop-portal-gtk            # GTK backend for xdg-desktop-portal
+#xdg-desktop-portal-hyprland       # Hyprland backend for xdg-desktop-portal
+#xmlstarlet                        # Command-line XML toolkit
+#xournalpp                         # Handwriting note-taking and PDF annotation
+#yaru-icon-theme                   # Ubuntu's Yaru icon theme
+#yay                               # AUR helper and pacman wrapper
+#zoxide                            # Smarter cd command that learns your habits
